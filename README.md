@@ -2,6 +2,8 @@
 
 An interactive Tableau HR analytics dashboard for exploring employee attrition and workforce trends.
 
+![HR Analytics Dashboard](assets/hr-dashboard.png)
+
 ## Dashboard Overview
 
 The Tableau workbook, `HR Analytics Dashboard.twb`, contains the **HR Dashboard** and the following analysis sheets:
