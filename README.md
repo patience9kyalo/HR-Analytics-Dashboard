@@ -28,11 +28,7 @@ The dashboard includes calculated measures for:
 
 The workbook uses an Excel data source named **HR Data**:
 
-- Sheet: `HR data`
-- Workbook referenced in Tableau: `C:/Users/Stine Nzioka/Downloads/HR Data.xlsx`
-- Expected source range: `A1:AM1471`
-
-The Excel file is not currently included in this repository. To open or refresh the workbook, download or create `HR Data.xlsx`, add it to Tableau, and replace the workbook's data source path with the location of the file.
+The Excel file is not currently included in this repository. Download or create `HR Data.xlsx`, add it to Tableau.
 
 ## Requirements
 
